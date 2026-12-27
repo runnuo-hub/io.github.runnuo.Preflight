@@ -1,0 +1,14 @@
+schema = 1
+id = "com.hihusky.Preflight"
+runtime_id = "preflight"
+kind = "extension"
+version = "0.1.0"
+target = "linux-x86_64"
+digest = "5506128ff066960e807bc8fb0a94a4a63d207b6c27316bdf5ac74871cddb8d08"
+
+[files]
+"plugin.toml" = "3502794046759320e9f2f96a3c872f07a7bd81117cccac3cc2c4270ac5439aca"
+"agents/auditor/agent.toml" = "b56943f2055a12a3da12355344611f76abbc736f29d91c1ff8c739b00f9f5c77"
+"workflows/preflight/plugin.toml" = "e0eb783001787c520937f43a45c5f1617e4cbe59bdb4a3219ffb51ec6d37654e"
+"workflows/preflight/app.wasm" = "61f7218089e3db6d6004f280b326701e45be862638ff818fe08fe8c2666a2e66"
+"workflows/quick-check/plugin.toml" = "cde7d2c6b390ae8aee9c63aeb5927ca4ad512dc8a56607b1cc798dfb4fc535fb"

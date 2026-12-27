@@ -1,5 +1,5 @@
 schema = 1
-id = "com.hihusky.Preflight"
+id = "io.github.runnuo.Preflight"
 name = "Pre-flight Release Gate"
 summary = "Deterministic workspace scan, parallel security/readiness audit, and live human release gate."
-developer = "com.hihusky"
+developer = "io.github.runnuo"

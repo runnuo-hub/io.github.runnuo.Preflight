@@ -2,7 +2,7 @@
 
 Deterministic workspace scan, parallel security/readiness audit, and live human release gate.
 
-This repository maintains the Nuo Hub distribution recipe for `com.hihusky.Preflight` on Linux x86-64. Desktop identifies this package as `preflight`. The publisher maintains the implementation separately.
+This repository maintains the Nuo Hub distribution recipe for `io.github.runnuo.Preflight` on Linux x86-64. Desktop identifies this package as `preflight`. The publisher maintains the implementation separately.
 
 - [Package recipe](package.toml) records the runtime ID, version, server digest and content hashes.
 - [Listing](metainfo.toml) supplies the display name, summary and developer namespace.

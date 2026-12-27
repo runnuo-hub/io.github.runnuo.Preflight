@@ -1,5 +1,5 @@
 schema = 1
-id = "com.hihusky.Preflight"
+id = "io.github.runnuo.Preflight"
 runtime_id = "preflight"
 kind = "extension"
 version = "0.1.0"

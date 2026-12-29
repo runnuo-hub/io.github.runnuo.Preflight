@@ -2,12 +2,12 @@
 
 Deterministic workspace scan, parallel security/readiness audit, and live human release gate.
 
-This repository maintains the Nuo Hub distribution recipe for `io.github.runnuo.Preflight` on Linux x86-64. Desktop identifies this package as `preflight`. The publisher maintains the implementation separately.
+This repository maintains the Nuo Hub distribution recipe for `io.github.runnuo.Preflight` as a portable bundle of independently versioned packages. Desktop identifies this package as `preflight-suite`. The publisher maintains the implementation separately.
 
-- [Package recipe](package.toml) records the runtime ID, version, server digest and content hashes.
+- [Package recipe](package.toml) records the runtime ID, version, bundle digest and file hashes.
 - [Listing](metainfo.toml) supplies the display name, summary and developer namespace.
 - [Listing icon](icon.png) and [editable SVG](icon.svg).
-- [Nuo Hub](https://runnuo-hub.github.io/registry/) distributes approved builds. Open **Extensions** in a compatible Nuo Desktop build and search for `preflight`.
+- [Nuo Hub](https://runnuo-hub.github.io/registry/) distributes approved builds. Open **Extensions** in a compatible Nuo Desktop build and search for `preflight-suite`.
 
 ## Rebuild the icon
 
